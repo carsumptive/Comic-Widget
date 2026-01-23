@@ -7,7 +7,7 @@ from pathlib import Path
 from datetime import datetime
 
 # Configuration
-API_KEY = 'elft91riZAz7EETySVZrXpAiQLEC9EuFVufvFufx4wiJ0t6KnX'
+API_KEY = 'INSERT TUMBLR API KEY'
 BLOG_NAME = 'calvinandhobbes-daily'
 OUTPUT_DIR = os.path.expanduser('~/Pictures/CalvinAndHobbes')
 
